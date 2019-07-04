@@ -1,0 +1,1 @@
+Steps to setup the rankings spreadsheet for a new season
